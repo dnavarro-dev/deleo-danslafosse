@@ -28,6 +28,7 @@ h1{font:400 clamp(42px,13.4vw,62px)/.92 Affiche,"Arial Narrow",sans-serif;text-t
 a:focus-visible{outline:3px solid #E8170E;outline-offset:3px}
 .autres{display:flex;justify-content:space-between;margin-top:6px}
 .autres a{color:#F2ECE2;font-size:14px;line-height:44px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(242,236,226,.45)}
+.pie a{color:inherit}
 .pie{margin-top:4px;font-size:11px;line-height:1.4;color:#a89f95}
 </style>
 </head>
@@ -45,13 +46,12 @@ a:focus-visible{outline:3px solid #E8170E;outline-offset:3px}
 <a data-p="youtube_music" href="https://music.youtube.com/watch?v=VAjJjnc6gjQ">YouTube Music</a>
 <a data-p="deezer" href="https://www.deezer.com/track/3556628011">Deezer</a>
 </nav>
-<p class="pie">Foto: baylestudio por DarkTone.D</p>
+<p class="pie">Foto: baylestudio por DarkTone.D<br>Esta página usa el píxel de Meta para medir nuestros anuncios. <a href="/confidentialite.html">Privacidad</a></p>
 </div>
 </main>
 <script>
-/* BROUILLON : pixel coupé. Passer PIXEL à true seulement à la mise en ligne validée par Denis,
-   et ajouter alors la ligne d'information sur la mesure au pied de page. */
-var PIXEL=false, ID='226905207157692', EVT='Escucha_Click';
+/* Pixel Deleo actif depuis la V4 (go de Denis, 30/12/2026) : PageView à l'ouverture, Escucha_Click à chaque bouton. */
+var PIXEL=true, ID='226905207157692', EVT='Escucha_Click';
 if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',ID);fbq('track','PageView')}
 document.querySelectorAll('a[data-p]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('trackCustom',EVT,{plataforma:a.dataset.p,titulo:'something_i_will_find'})})});
 </script>
