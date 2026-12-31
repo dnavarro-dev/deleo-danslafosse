@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fr">
 <head>
+<!-- V12 (31/12/2026) : la démo devient une version inédite, jusqu'au 24/02 (D-261231-17). -->
 <!-- V11 (28/10/2026) : bloc « Prochaine date » (Albi, 9 octobre, passé) retiré ; aucune date annoncée (D-261028-13). -->
 <!-- V10 (28/10/2026) : lien Facebook du pied corrigé vers la Page du groupe (facebook.com/officialdeleo ; l'ancien lien menait à une autre société), D-261028-12. -->
 <!-- V9 (28/10/2026) : mesure d'audience Vercel Web Analytics (sans cookie, aucune donnée personnelle), go de Denis du 28/10. Seul changement : la balise ci-dessous. -->
@@ -42,7 +43,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deleo · On a besoin de vous</title>
-<meta name="description" content="On a besoin de vous. Un contact direct avec Deleo, par mail : l'essentiel, du son neuf, et à l'inscription une démo inédite, jamais partagée.">
+<meta name="description" content="On a besoin de vous. Un contact direct avec Deleo, par mail : l'essentiel, du son neuf, et à l'inscription une version inédite, avant sa sortie.">
 <meta property="og:title" content="Deleo · On a besoin de vous">
 <meta property="og:description" content="Un contact direct, par mail. Rien entre vous et nous. À l'inscription : une démo inédite.">
 <meta property="og:type" content="website">
@@ -141,7 +142,7 @@ fbq('init','226905207157692');fbq('track','PageView');
   <h1 class="titre"><span>On a besoin de vous.</span></h1>
 
   <p>Un contact direct avec ceux qui nous écoutent vraiment. Par mail, rien entre vous et nous.</p>
-  <p class="promesse">L'essentiel, du son neuf, et tout de suite <b>une démo inédite, jamais partagée</b>.</p>
+  <p class="promesse">L'essentiel, du son neuf, et tout de suite <b>une version inédite, avant sa sortie</b>.</p>
 
   <form id="sib-form" method="POST" action="https://76fdaee8.sibforms.com/serve/MUIFACUCAgER_3Fea80p6KuMjggVmUucQRkQO298QBi5WKbRHLlipofV6bODq1WZZ89lr83A5m4a4uaYBif5Ot0YnVhzTexP7z15E5GMpI9CfFiCNQppbq-nobf7zgum04aYfWEU5yGCSyd2a8Zc2F6fsrnxiXQ9P428OuAoKdamb6b_WS-m3ToYiA-UeGrTJh8DnrgMG2K0VR6Kkw==" novalidate>
     <div class="row">
@@ -177,7 +178,7 @@ fbq('init','226905207157692');fbq('track','PageView');
     fetch(f.action+'?isAjax=1',{method:'POST',body:fd,headers:{'Accept':'application/json'}})
       .then(function(r){return r.json().catch(function(){return {success:r.ok};});})
       .then(function(j){
-        if(j&&(j.success||j.status==='success')){lead();show("Vous êtes dans la fosse. Regardez votre boîte mail : la démo arrive.");f.reset();}
+        if(j&&(j.success||j.status==='success')){lead();show("Vous êtes dans la fosse. Regardez votre boîte mail : le titre arrive.");f.reset();}
         else{show("Ça n'a pas marché de notre côté. Réessayez dans une minute.",true);}
       })
       .catch(function(){lead();native=true;f.submit();})
